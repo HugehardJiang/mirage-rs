@@ -1,0 +1,24 @@
+[listen]
+addr = "0.0.0.0:443"
+
+[tls]
+cert = "/path/fullchain.pem"
+key = "/path/privkey.pem"
+
+[mirage]
+path = "/._m/OPAQUE"
+
+[auth]
+auth_key_base64 = "CHANGE_ME_BASE64_32_BYTES"
+replay_cache_seconds = 300
+timestamp_skew_seconds = 120
+
+[fallback]
+mode = "static"
+static_title = "Welcome"
+static_body = "OK"
+
+[features]
+udp_over_stream = false
+adaptive_padding = false
+

@@ -1,0 +1,47 @@
+[workspace]
+members = [
+  "crates/mirage-core",
+  "crates/mirage-client",
+  "crates/mirage-server",
+  "crates/mirage-cli",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "1.0"
+base64 = "0.22"
+blake3 = "1.5"
+bytes = "1.7"
+clap = { version = "4.5", features = ["derive"] }
+futures-util = "0.3"
+hex = "0.4"
+hkdf = "0.12"
+http = "1.1"
+http-body-util = "0.1"
+hyper = { version = "1.4", features = ["client", "http1", "http2", "server"] }
+hyper-tungstenite = "0.14"
+hyper-util = { version = "0.1", features = ["client", "client-legacy", "http1", "http2", "server", "tokio"] }
+percent-encoding = "2.3"
+rand = "0.8"
+rustls = "0.23"
+rustls-pemfile = "2.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+subtle = "2.6"
+thiserror = "2.0"
+tokio = { version = "1.39", features = ["full"] }
+tokio-rustls = "0.26"
+tokio-stream = "0.1"
+tokio-tungstenite = { version = "0.24", features = ["rustls-tls-webpki-roots"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+url = "2.5"
+webpki-roots = "0.26"
+zeroize = { version = "1.8", features = ["zeroize_derive"] }

@@ -1,0 +1,21 @@
+[local]
+socks5 = "127.0.0.1:1080"
+http = "127.0.0.1:8080"
+http_enabled = true
+
+[remote]
+server = "example.com"
+port = 443
+server_name = "www.example.com"
+path = "/._m/OPAQUE"
+transport = "h2"
+fallback = ["ws"]
+
+[auth]
+client_id = "client-001"
+auth_key_base64 = "CHANGE_ME_BASE64_32_BYTES"
+
+[features]
+udp_over_stream = false
+adaptive_padding = false
+
